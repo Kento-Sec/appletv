@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>AutoJoin</key>
+            <true/>
+            <key>CaptiveBypass</key>
+            <false/>
+            <key>DisableAssociationMACRandomization</key>
+            <false/>
+            <key>EncryptionType</key>
+            <string>WPA3</string>
+            <key>HIDDEN_NETWORK</key>
+            <false/>
+            <key>IsHotspot</key>
+            <false/>
+            <key>Password</key>
+            <string>1111aaaa</string>
+            <key>PayloadDescription</key>
+            <string>配置 Wi-Fi 设置</string>
+            <key>PayloadDisplayName</key>
+            <string>Wi-Fi (ORBI91)</string>
+            <key>PayloadIdentifier</key>
+            <string>com.apple.wifi.managed.ORBI91</string>
+            <key>PayloadType</key>
+            <string>com.apple.wifi.managed</string>
+            <key>PayloadUUID</key>
+            <string>A1B2C3D4-E5F6-7890-ABCD-EF1234567890</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>ProxyType</key>
+            <string>Manual</string>
+            <key>ProxyServer</key>
+            <string>10.0.0.63</string>
+            <key>ProxyServerPort</key>
+            <integer>32768</integer>
+            <key>SSID_STR</key>
+            <string>ORBI91</string>
+        </dict>
+        <dict>
+            <key>PayloadDescription</key>
+            <string>配置全局 HTTP 代理</string>
+            <key>PayloadDisplayName</key>
+            <string>全局 HTTP 代理</string>
+            <key>PayloadIdentifier</key>
+            <string>com.apple.proxy.http.global</string>
+            <key>PayloadType</key>
+            <string>com.apple.proxy.http.global</string>
+            <key>PayloadUUID</key>
+            <string>B2C3D4E5-F6A7-8901-BCDE-F12345678901</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>ProxyCaptiveLoginAllowed</key>
+            <true/>
+            <key>ProxyServer</key>
+            <string>10.0.0.63</string>
+            <key>ProxyServerPort</key>
+            <integer>32768</integer>
+            <key>ProxyType</key>
+            <string>Manual</string>
+        </dict>
+    </array>
+    <key>PayloadDescription</key>
+    <string>Apple TV 网络代理配置文件</string>
+    <key>PayloadDisplayName</key>
+    <string>AppletvVPN</string>
+    <key>PayloadIdentifier</key>
+    <string>com.appletv.proxy.config</string>
+    <key>PayloadOrganization</key>
+    <string>Personal</string>
+    <key>PayloadRemovalDisallowed</key>
+    <false/>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadUUID</key>
+    <string>C3D4E5F6-A7B8-9012-CDEF-123456789012</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+</dict>
+</plist>
